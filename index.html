@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basilic & Co - Menu multilingue</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo-mark" aria-hidden="true">B&Co</span>
+          <div>
+            <p class="eyebrow" data-i18n="eyebrow">Pizzas de terroir</p>
+            <h1>Basilic & Co</h1>
+          </div>
+        </div>
+        <label class="language-picker">
+          <span data-i18n="languageLabel">Langue</span>
+          <select id="languageSelect" aria-label="Choisir la langue">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="de">Deutsch</option>
+            <option value="nl">Nederlands</option>
+          </select>
+        </label>
+      </header>
+
+      <section class="hero" aria-label="Presentation Basilic et Co">
+        <div>
+          <p class="season" data-i18n="season">Carte ete 2026 - cap sur la Corse</p>
+          <p class="intro" data-i18n="welcome">
+            Pizzas artisanales, produits regionaux et recettes preparees devant vous.
+          </p>
+          <p class="notice" data-i18n="allergens">
+            Allergies ou regime alimentaire : demandez conseil a l'equipe avant de commander.
+          </p>
+        </div>
+      </section>
+
+      <section class="pizza-details" aria-label="Pizza options">
+        <div class="pizza-detail">
+          <h2 data-i18n="pizzaSizes">Pizza sizes</h2>
+          <ul>
+            <li><strong data-i18n="smallPizza">Small</strong><span data-i18n="smallPizzaInfo">26 cm</span></li>
+            <li><strong data-i18n="pizzette">Pizzette</strong><span data-i18n="pizzetteInfo">Half a 31 cm pizza with a small green salad</span></li>
+            <li><strong data-i18n="classicPizza">Classic</strong><span data-i18n="classicPizzaInfo">31 cm</span></li>
+          </ul>
+        </div>
+        <div class="pizza-detail">
+          <h2 data-i18n="supplements">Supplements</h2>
+          <p data-i18n="supplementInfo">Add an ingredient to the recipe of your choice for 2 EUR.</p>
+        </div>
+      </section>
+
+      <section id="section-allergens" class="allergen-panel" aria-labelledby="allergenTitle">
+        <div class="allergen-heading">
+          <div>
+            <p class="section-kicker" data-i18n="allergenKicker">For your safety</p>
+            <h2 id="allergenTitle" data-i18n="allergenTitle">Allergen search</h2>
+          </div>
+          <a
+            class="allergen-source"
+            href="https://basilic-and-co.com/wp-content/uploads/2025/10/Basilic-co_Allergenes_10.2025.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="allergenSource"
+          >
+            Official allergen grid - Summer 2026
+          </a>
+        </div>
+        <p class="allergen-intro" data-i18n="allergenIntro">
+          Search for an allergen to display products that declare it.
+        </p>
+        <div class="allergen-controls">
+          <label class="allergen-field" for="allergenSearch">
+            <span data-i18n="allergenLabel">Allergen</span>
+            <input
+              id="allergenSearch"
+              type="search"
+              list="allergenOptions"
+              autocomplete="off"
+              data-i18n-placeholder="allergenPlaceholder"
+              placeholder="e.g. peanuts, milk or gluten"
+            />
+          </label>
+          <button id="clearAllergen" class="clear-allergen" type="button" data-i18n="allergenClear">Clear</button>
+        </div>
+        <datalist id="allergenOptions">
+          <option value="Gluten"></option>
+          <option value="Crustaceans"></option>
+          <option value="Eggs"></option>
+          <option value="Fish"></option>
+          <option value="Peanuts"></option>
+          <option value="Soy"></option>
+          <option value="Milk"></option>
+          <option value="Tree nuts"></option>
+          <option value="Celery"></option>
+          <option value="Mustard"></option>
+          <option value="Sesame"></option>
+          <option value="Sulphites"></option>
+          <option value="Lupin"></option>
+          <option value="Molluscs"></option>
+        </datalist>
+        <p id="allergenStatus" class="allergen-status" role="status" aria-live="polite"></p>
+        <ul id="allergenResults" class="allergen-results" aria-live="polite"></ul>
+        <p class="allergen-warning" data-i18n="allergenWarning">
+          Results are informational only. Recipes and shared preparation areas can change: always confirm with our team before ordering.
+        </p>
+      </section>
+
+      <nav class="tabs" aria-label="Categories du menu">
+        <button class="tab" data-category="allergens" data-i18n="allergenTab">Allergens</button>
+        <button class="tab is-active" data-category="burratas" data-i18n="burratas">Burratas</button>
+        <button class="tab" data-category="smallSalads" data-i18n="smallSalads">Petites salades</button>
+        <button class="tab" data-category="seasonal" data-i18n="seasonal">Saison</button>
+        <button class="tab" data-category="focacce" data-i18n="focacce">Focacce</button>
+        <button class="tab" data-category="essentials" data-i18n="essentials">Essentielles</button>
+        <button class="tab" data-category="terroirs" data-i18n="terroirs">Terroirs</button>
+        <button class="tab" data-category="fresh" data-i18n="fresh">Fraicheur</button>
+        <button class="tab" data-category="insolite" data-i18n="insolite">Insolites</button>
+        <button class="tab" data-category="salads" data-i18n="salads">Salades</button>
+        <button class="tab" data-category="gratins" data-i18n="gratins">Gratins</button>
+        <button class="tab" data-category="desserts" data-i18n="desserts">Desserts</button>
+        <button class="tab" data-category="softs" data-i18n="softs">Softs</button>
+        <button class="tab" data-category="redWines" data-i18n="redWines">Vins rouges</button>
+        <button class="tab" data-category="whiteWines" data-i18n="whiteWines">Vins blancs</button>
+        <button class="tab" data-category="roseWines" data-i18n="roseWines">Vins roses</button>
+        <button class="tab" data-category="draftBeers" data-i18n="draftBeers">Bieres pression</button>
+        <button class="tab" data-category="bottledBeers" data-i18n="bottledBeers">Bieres canettes</button>
+        <button class="tab" data-category="aperitifsDigestifs" data-i18n="aperitifsDigestifs">Aperitifs &amp; digestifs</button>
+      </nav>
+
+      <section id="menuList" class="menu-list" aria-live="polite"></section>
+
+      <footer>
+        <span data-i18n="footer">Carte complete basee sur la carte officielle Basilic & Co. Prix a confirmer en restaurant.</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
